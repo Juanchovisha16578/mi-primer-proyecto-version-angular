@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Taller para Casa — CSS</title>
+        <link rel="stylesheet" href="portafolio.css" />
+        
+        <!--
+            ==============================================
+            TALLER PARA CASA — Introducción a CSS
+            ==============================================
+            INSTRUCCIONES:
+            1. Lee cada actividad con cuidado.
+            2. Agrega tu CSS en el bloque <style> del <head>
+                (marcado con 👇 TU CSS AQUÍ).
+                3. Abre este archivo en el navegador para ver
+                los cambios en tiempo real.
+                4. ¡No borres el HTML, solo agrega CSS!
+                ==============================================
+                -->
+                
+                <style>
+                    /* ================================================
+                    ESTILOS BASE DEL TALLER — no los modifiques
+                    Estos dan el diseño de las tarjetas y títulos
+                    ================================================ */
+                    
+                    /* ================================================
+                    👇 TU CSS AQUÍ — escribe debajo de esta línea
+                    Agrega los estilos de cada actividad aquí
+                    ================================================ */
+                    
+                    /* --- ACTIVIDAD 1 ---
+                    Dale estilo al párrafo con id="mi-parrafo":
+                    color azul, font-size 20px, text-align center */
+                    
+                    /* --- ACTIVIDAD 2 ---
+                    Crea la clase .resaltado:
+                    fondo amarillo, borde izquierdo naranja, padding
+                    Luego agrega class="resaltado" al primer párrafo del HTML */
+                    
+                    /* --- ACTIVIDAD 3 ---
+                    Dale estilo a #mi-titulo y a #mi-descripcion
+                    con las propiedades de texto que aprendiste */
+                    
+                    /* --- ACTIVIDAD 4 ---
+                    Dale estilo a #mi-caja:
+                    background-color, border, border-radius, padding */
+                    
+                    /* --- ACTIVIDAD 5 ---
+                    Estiliza #tarjeta, .nombre y .profesion
+                    con los colores y propiedades que quieras */
+                    </style>
+    </head>
+    <body>
+        <div id="encabezado-taller">
+            <h1>🎨 Taller para Casa — CSS</h1>
+            <p>Agrega tu CSS en el bloque &lt;style&gt; del &lt;head&gt;</p>
+        </div>
+        
+        <!-- ============================================================
+        ACTIVIDAD 1 — Estilizar con ID
+        ============================================================ -->
+        <div class="actividad">
+            <div class="actividad-titulo">
+                <span class="num">1</span> Cambia el estilo de un párrafo
+            </div>
+            <div class="actividad-cuerpo">
+                <div class="instruccion">
+                    📝 <strong>Qué hacer:</strong> En el &lt;style&gt; del &lt;head&gt;,
+                    escribe CSS para que el párrafo con
+                    <code>id="mi-parrafo"</code> tenga: color de texto azul, tamaño de
+                    fuente 20px y texto centrado.
+                </div>
+                
+                <div class="zona-trabajo">
+                    <p id="mi-parrafo">
+                        ¡Hola! Soy un párrafo al que debes darle estilo con CSS.
+                        Tambien me llamo juan david
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ============================================================
+        ACTIVIDAD 2 — Crear y usar una clase
+        ============================================================ -->
+        <div class="actividad">
+            <div class="actividad-titulo">
+                <span class="num">2</span> Crea y usa una clase
+            </div>
+            <div class="actividad-cuerpo">
+                <div class="instruccion">
+                    📝 <strong>Qué hacer:</strong> Crea la clase
+                    <code>.resaltado</code> en el &lt;style&gt;. Debe tener fondo
+                    amarillo, borde izquierdo naranja de 4px y padding. Luego agrega
+                    <code>class="resaltado"</code> al primer párrafo de abajo en el HTML.
+                </div>
+                
+                <div class="zona-trabajo">
+                    <!-- 👇 Agrega class="resaltado" a este primer párrafo -->
+                    <p class="resaltado">
+                        Este párrafo debe verse resaltado cuando le agregues la clase.
+                    </p>
+                    <p>Este párrafo NO debe cambiar — no tiene la clase.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ============================================================
+        ACTIVIDAD 3 — Propiedades de texto
+        ============================================================ -->
+        <div class="actividad">
+            <div class="actividad-titulo">
+                <span class="num">3</span> Propiedades de texto
+            </div>
+            <div class="actividad-cuerpo">
+                <div class="instruccion">
+                    📝 <strong>Qué hacer:</strong> Dale estilo al título con
+                    <code>id="mi-titulo"</code> y al párrafo con
+                    <code>id="mi-descripcion"</code>. El título debe ser grande y
+                    llamativo. El párrafo debe ser cómodo de leer (usa
+                    <code>line-height</code>).
+                </div>
+                
+                <div class="zona-trabajo">
+                    <h2 id="mi-titulo">¡Mi título favorito!</h2>
+                    <p id="mi-descripcion">
+                        Este es un párrafo de ejemplo. Practica cambiando su color, tamaño
+                        de fuente e interlineado para que sea fácil y cómodo de leer.
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ============================================================
+        ACTIVIDAD 4 — Colores y fondos
+        ============================================================ -->
+        <div class="actividad">
+            <div class="actividad-titulo">
+                <span class="num">4</span> Colores y fondos
+            </div>
+            <div class="actividad-cuerpo">
+                <div class="instruccion">
+                    📝 <strong>Qué hacer:</strong> Dale estilo al div con
+                    <code>id="mi-caja"</code>. Ponle un color de fondo, un borde y
+                    esquinas redondeadas (<code>border-radius</code>). Prueba escribir el
+                    color en hexadecimal y también en <code>rgb()</code>.
+                </div>
+                
+                <div class="zona-trabajo">
+                    <div id="mi-caja">
+                        <p>
+                            Soy una caja. Dale color de fondo, borde y esquinas redondeadas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ============================================================
+        ACTIVIDAD 5 — Junta todo
+        ============================================================ -->
+        <div class="actividad">
+            <div class="actividad-titulo">
+                <span class="num">5</span> ¡Junta todo! — Mi tarjeta de presentación
+            </div>
+            <div class="actividad-cuerpo">
+                <div class="instruccion">
+                    📝 <strong>Qué hacer:</strong> Estiliza la tarjeta de abajo usando
+                    todo lo que aprendiste. Usa <code>#tarjeta</code> para la caja
+                    principal, <code>.nombre</code> para el título y
+                    <code>.profesion</code> para el subtítulo. ¡Tú eliges los colores!
+                </div>
+                
+                <div class="zona-trabajo">
+                    <div id="tarjeta">
+                        <h2 class="nombre">Juan David Vilanueva Rojas</h2>
+                        <p class="profesion">Estudiante de Desarrollo Web</p>
+                        <p>¡Me encanta aprender TS!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- ============================================================
+        ACTIVIDAD JS — Práctica de 25 minutos 
+        ============================================================ -->
+        <div id="encabezado-taller">
+            <h1>💻 Taller para Casa — JS</h1>
+        </div>
+        <div class="actividad">
+            <div class="actividad-titulo">
+                <span class="num">1</span> Ejercicio 
+            </div>      
+            <div class="actividad-cuerpo">
+                <div class="instruccion">
+                    📝 <strong>Qué hacer:</strong> Crea una variable con tu nombre y muéstrala en el h1 de
+                    página HTML con JS  
+                </div>
+                
+                <div class="zona-trabajo">
+                    <h1>Hola, mi nombre es {{ nombreUsuario}}</h1>
+                </div>
+                </div>
+            </div>
+
+            <div class="actividad">
+                <div class="actividad-titulo">
+                    <span class="num">2</span> Ejercicio 
+                </div>      
+                <div class="actividad-cuerpo">
+                    <div class="instruccion">
+                        📝 <strong>Qué hacer:</strong> Crea un array de 4 productos genera la lista &lt;ul&gt;
+                        completa usando innerHTML     
+                    </div>
+                    
+                    <div class="zona-trabajo">
+                        <h3>Lista de compras</h3>
+                        <ul>
+                            <li *ngFor="let producto of listaProductos">
+                                {{ producto }}
+                            </li>
+                        </ul>
+                    </div>
+                    </div>
+                </div>
+            
+            <div class="actividad">
+                <div class="actividad-titulo">
+                    <span class="num">3</span> Ejercicio 
+                </div>      
+                <div class="actividad-cuerpo">
+                    <div class="instruccion">
+                        📝 <strong>Qué hacer:</strong> Crea un boton que al clicar cambie el color de fondo 
+                        de la página (usa classList.toggle)     
+                    </div>
+                    
+                    <div class="zona-trabajo especial main-container" [class.dark-theme]="modoOscuro">
+                        <h1>{{ modoOscuro ? 'Modo Oscuro' : 'Modo Claro'}}</h1>
+                        <button class="modoOscuro boton" (click)="alternarFondo()">{{ modoOscuro ? 'Poner color por defecto' : 'Poner color oscuro'}}</button>
+                    </div>
+                    </div>
+                </div>
+            
+            <div class="actividad">
+                <div class="actividad-titulo">
+                    <span class="num">4</span> Ejercicio 
+                </div>      
+                <div class="actividad-cuerpo">
+                    <div class="instruccion">
+                        📝 <strong>Qué hacer:</strong> Crea una función -> validarEmail(email) que retorne true/false y muestre el mensaje en el DOM
+                    </div>
+                    
+                    <div class="zona-trabajo container">
+                        <input type="email" [(ngModel)]="emailInput" placeholder="Ingresa tu email" class="inputEmail" (input)="validarEmail()">
+                        <p [ngClass]="{'texto-exito': esValido, 'texto-error': !esValido}">{{ mensajeDom }}</p>
+                    </div>
+                    </div>
+                </div>
+            
+            
+            <div id="pie-taller">
+                Taller para Casa · Introducción a CSS · Introducción a JS · Desarrollo Web
+            </div>
+            <script src="../../assets/js/portafolio.js"></script>
+        </body>
+        </html>
+        
